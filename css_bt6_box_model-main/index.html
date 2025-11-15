@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS Box Model</title>
+    <style>
+.box {
+  width: 200px;
+  height: 200px;
+  box-sizing: border-box;
+}
+
+.box1 {
+  background-color: cadetblue;
+  padding: 20px;
+  border: 10px solid black;
+  margin: 0;
+}
+
+.box1 p {
+  margin: 0;
+}
+.box2 {
+    background-color: gold;
+    border-top: 20px solid black;
+    border-bottom: 20px solid black;
+    border-right: 8px solid black;
+    border-left: 8px solid black;
+    border-style: dashed;
+    margin-left: 200px;
+    margin-top: -10px;
+}
+.box3 {
+  background-color: indianred;
+  border: 10px solid black;
+  border-style: dotted;
+  margin-left: 0px;
+  margin-top: -10px;
+}
+    </style>
+  </head>
+
+  <body>
+    <div class="box box1"></div>
+
+  <div class="box box2"></div>
+
+  <div class="box box3"></div>
+  </body>
+</html>
